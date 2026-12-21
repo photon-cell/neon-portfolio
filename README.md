@@ -1,0 +1,43 @@
+# Neon Portfolio
+
+A responsive personal portfolio for John, an aspiring frontend developer. Built with React, Vite and custom CSS, with a dark visual theme, purple/blue gradients and animated interactions.
+
+## Featured work
+
+### Weather Dashboard
+- Live demo: https://weather-dashboard-wdd.netlify.app/
+- Source code: https://github.com/photon-cell/weather-dashboard
+- Search weather by city or use browser location; view current conditions and a five-day forecast.
+- Built with React, JavaScript, CSS and the OpenWeather API.
+
+### Neon Portfolio
+- This repository contains the portfolio website.
+- Built with React, JavaScript, CSS and Vite.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+The production build is generated in `dist`.
+
+## Personalise
+
+Update `src/data.js` to change profile details, skills and projects. Add your email and LinkedIn URL when you are ready to publish them. Update the metadata in `index.html` if the site title or description changes.
+
+## Deployment
+
+Import the GitHub repository into Netlify or another Vite-compatible host. Use `npm run build` as the build command and `dist` as the publish directory.
+
+## Contact
+
+GitHub: https://github.com/photon-cell
