@@ -35,5 +35,14 @@ export const projects = [
     stack: ["React", "JavaScript", "CSS", "Vite"],
     github: "https://github.com/photon-cell",
     demo: ""
+  },
+  {
+    number: "03",
+    name: "CommonGround",
+    type: "FULL-STACK PROJECT · COMMUNITY PLATFORM",
+    description: "A full-stack community mutual-aid platform connecting neighbors to report local issues, coordinate help, and track real-time community impact. Built authentication, user profiles, and role-based permissions with Supabase Auth & Postgres. Includes community posts and comments, local problem reporting, help request/offer matching, a unified activity notifications feed, a Resource Finder, and an Impact Dashboard—deployed with CI/CD and SPA routing on Netlify.",
+    stack: ["React", "Vite", "Tailwind CSS", "Supabase", "Lucide Icons", "Netlify"],
+    github: "https://github.com/photom-cell/commonground",
+    demo: "https://commonground-n35c.netlify.app/"
   }
 ];
