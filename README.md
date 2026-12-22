@@ -14,6 +14,15 @@ A responsive personal portfolio for John, an aspiring frontend developer. Built 
 - This repository contains the portfolio website.
 - Built with React, JavaScript, CSS and Vite.
 
+### CommonGround
+
+A full-stack community mutual-aid platform connecting neighbors to report local issues, coordinate help, and track real-time community impact.
+
+- Live demo: https://commonground-n35c.netlify.app/
+- Source code: https://github.com/photom-cell/commonground
+- Includes user profiles, community posts and comments, help request and offer matching, a notifications feed, a Resource Finder, and an Impact Dashboard.
+- Built with React, Vite, Tailwind CSS, Supabase, Lucide Icons and Netlify.
+
 ## Run locally
 
 ```bash
