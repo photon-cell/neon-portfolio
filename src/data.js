@@ -44,5 +44,14 @@ export const projects = [
     stack: ["React", "Vite", "Tailwind CSS", "Supabase", "Lucide Icons", "Netlify"],
     github: "https://github.com/photon-cell/commonground",
     demo: "https://commonground-n35c.netlify.app/"
+  },
+  {
+    number: "04",
+    name: "Foundit",
+    type: "PROJECT · GITHUB REPOSITORY",
+    description: "Explore Foundit, its source code, and implementation details on GitHub.",
+    stack: [],
+    github: "https://github.com/photon-cell/foundit",
+    demo: ""
   }
 ];

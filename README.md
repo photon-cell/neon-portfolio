@@ -23,6 +23,9 @@ A full-stack community mutual-aid platform connecting neighbors to report local 
 - Includes user profiles, community posts and comments, help request and offer matching, a notifications feed, a Resource Finder, and an Impact Dashboard.
 - Built with React, Vite, Tailwind CSS, Supabase, Lucide Icons and Netlify.
 
+### Foundit
+- Source code: https://github.com/photon-cell/foundit
+
 ## Run locally
 
 ```bash
