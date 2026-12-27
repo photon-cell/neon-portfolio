@@ -47,10 +47,10 @@ export const projects = [
   },
   {
     number: "04",
-    name: "Foundit",
-    type: "PROJECT · GITHUB REPOSITORY",
-    description: "Explore Foundit, its source code, and implementation details on GitHub.",
-    stack: [],
+    name: "FoundIt",
+    type: "FULL-STACK PROJECT · LOST & FOUND PLATFORM",
+    description: "A real-time Lost & Found web app with weighted smart matching, interactive Leaflet maps, RLS-protected claim messaging, and live notifications.",
+    stack: ["React 19", "Vite 8", "React Router 7", "Supabase", "Leaflet", "Cloudflare Workers/Pages"],
     github: "https://github.com/photon-cell/foundit",
     demo: "https://foundit.john-shrestha9747.workers.dev/"
   }
