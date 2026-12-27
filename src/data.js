@@ -52,6 +52,6 @@ export const projects = [
     description: "Explore Foundit, its source code, and implementation details on GitHub.",
     stack: [],
     github: "https://github.com/photon-cell/foundit",
-    demo: ""
+    demo: "https://foundit.john-shrestha9747.workers.dev/"
   }
 ];
